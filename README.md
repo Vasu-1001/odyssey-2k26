@@ -1,7 +1,11 @@
 # ODYSSEY 2K26 - Anti-Gravity Symposium Website
 
 This is the official repository for the ODYSSEY 2K26 symposium website, featuring an immersive "Anti-Gravity" theme with floating elements, 3D interactions, and a futuristic aesthetic.
-
+## Tech Stack
+- **Frontend**: React (Vite)
+- **Styling**: Tailwind CSS + Framer Motion
+- **Icons**: Lucide React
+- **Backend**: Supabase (for registrations)
 
 
 ## Setup Instructions
